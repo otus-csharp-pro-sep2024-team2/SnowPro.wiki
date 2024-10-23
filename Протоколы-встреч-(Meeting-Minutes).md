@@ -1,5 +1,6 @@
 Ссылка для созвонов:
 https://meet.google.com/uno-vhiz-rfp
+
 ---
 
 # 21.10.2024
