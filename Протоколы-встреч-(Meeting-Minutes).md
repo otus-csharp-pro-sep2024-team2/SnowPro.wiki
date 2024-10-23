@@ -1,3 +1,7 @@
+Ссылка для созвонов:
+https://meet.google.com/uno-vhiz-rfp
+---
+
 # 21.10.2024
 Обсуждали единое описание проекта
 
@@ -40,8 +44,5 @@
 * Тузов Максим
 
 Познакомились, рассказали о себе, своих целях.
-Ссылка на исходный документ описания встреч (27.09 и 02.10): https://docs.google.com/document/d/1F5wFVjrIuPU2TErfGtb9O2066ZAhSjO8nUWzVV_mDc4/edit?tab=t.0
 
----
-Ссылка для созвонов:
-https://meet.google.com/uno-vhiz-rfp
+Ссылка на исходный документ описания встреч (27.09 и 02.10): https://docs.google.com/document/d/1F5wFVjrIuPU2TErfGtb9O2066ZAhSjO8nUWzVV_mDc4/edit?tab=t.0
