@@ -5,7 +5,7 @@ Welcome to the SnowPro wiki!
 **Цель** -  Разбить на сервисы и распределить между участниками
 |                               Сервис                                 | Ответственный|
 |                --------------------------                            |     ----     |
-|   [[UserIdentityService\|Сервис. Технический. UserIdentityService]]  |      ???     |
+|   [[UserIdentityService\|Сервис. Технический. UserIdentityService]]  |     Гузель   |
 |   [[NotificationService\|Сервис. Технический. NotificationService]]  |      ???     |
 |          [[MediaService\|Сервис. Технический. MediaService]]         |      ???     |
 |          [[ScheduleService\|Сервис. Бизнес. ScheduleService]]        |      ???     |
