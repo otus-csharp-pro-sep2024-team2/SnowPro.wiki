@@ -15,3 +15,9 @@ Welcome to the SnowPro wiki!
 |Биз|     [[SubscriptionService\|Сервис. Бизнес. SubscriptionService]]     |      Вика    |    2    |
 |Биз| [[SlopeInformationService\|Сервис. Бизнес. SlopeInformationService]] |      Максим  |    3    |
 
+Необходимый минимум
+1. База данных
+2. Асинхронность
+3. Многопоточность
+4. Шаблоны проектирования
+5. Общение с микросервисом по RabbitMQ
