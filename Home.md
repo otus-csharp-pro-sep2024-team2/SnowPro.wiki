@@ -1,7 +1,3 @@
-Welcome to the SnowPro wiki!
-
-***
-
 # Полезные ссылки
  - [[Протоколы созвонов (Meeting Minutes)]]
  - [Backlog задач](https://github.com/orgs/otus-csharp-pro-sep2024-team2/projects/1/views/1)
