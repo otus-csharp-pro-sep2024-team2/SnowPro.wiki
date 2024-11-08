@@ -6,8 +6,10 @@
 
 ## Внешние ссылки
  - [refactoring-guru](https://refactoring.guru/) - полезные советы  по рефакторингу кода (работает только под vpn)
+ - [Гайд по Docker](https://badtry.net/docker-tutorial-dlia-novichkov-rassmatrivaiem-docker-tak-iesli-by-on-byl-ighrovoi-pristavkoi/) - рекомендация от Павла Нилова (вел ретро 2)
 
 
+***
 # Выбор темы проекта, описание проекта
  - [[Агрегирующее описание видения проекта]]
 
