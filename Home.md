@@ -1,8 +1,9 @@
 # Полезные ссылки
 ## Внутри проекта
+ - [[Глоссарий]]
  - [[Протоколы созвонов (Meeting Minutes)]]
  - [Backlog задач](https://github.com/orgs/otus-csharp-pro-sep2024-team2/projects/1/views/1)
- - [[Глоссарий]]
+
 ## Внешние ссылки
  - [refactoring-guru](https://refactoring.guru/) - полезные советы  по рефакторингу кода (работает только под vpn)
 
