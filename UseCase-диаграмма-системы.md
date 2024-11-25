@@ -1,0 +1,1 @@
+![UseCase системы_ общая](https://github.com/user-attachments/assets/d816c233-e258-47ce-b316-db80c8dcabad)
