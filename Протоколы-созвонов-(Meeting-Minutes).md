@@ -2,6 +2,25 @@
 https://meet.google.com/uno-vhiz-rfp
 
 ---
+# 27.11.2024
+### Участвовали:
+* Александр Ефимцев
+* Ганиева Гузель
+* Татьяна Басаргина
+* Тузов Максим
+* Олег Голенищев (ментор)
+### Обсуждали
+* Обратная связь по UseCase, ER диаграммам
+
+Обсуждали UserIdentityService, ScheduleService, ProfileService, LessonService
+
+Далее необходимо сделать диаграммы классов по двум другим диаграммам: 
+- из Use Case методы
+- из ERD поля
+
+Пример диаграммы классов: https://github.com/IT-Siberians/Clean-Architecture-DDD-Demo/tree/main/docs 
+в файле [class.drawio](https://github.com/IT-Siberians/Clean-Architecture-DDD-Demo/blob/main/docs/class.drawio) (открывать в https://app.diagrams.net/)
+
 # 13.11.2024
 ### Участвовали:
 * Александр Ефимцев
