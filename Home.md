@@ -31,7 +31,7 @@
 |Тех|   [[NotificationService\|Сервис. Технический. NotificationService]]  |    Вика      |    2    |    ✔   |       n/a       |
 |Тех|          [[MediaService\|Сервис. Технический. MediaService]]         |  Таня        |    2    |    ✔   |       ✔(n/a)       |
 |Биз|          [[ScheduleService\|Сервис. Бизнес. ScheduleService]]        |  Максим      |    1    |    ✔   |       ✔         |✔   |
-|Биз|          [[ProfileService\|Сервис. Бизнес. ProfileService]]          | Таня         |    1    |    ✔   |       ✔         |✔   |
+|Биз|          [[ProfileService\|Сервис. Бизнес. ProfileService]]          | Таня         |    1    |    ✔   |       ✔         |✔   |    ✔   
 |Биз|           [[LessonService\|Сервис. Бизнес. LessonService]]           |      Саша    |    1    |    ✔   |       ✔         |✔
 |Биз|   [[ClientReviewService\|Сервис. Бизнес. ClientReviewService]]       |   Максим     |    2    |    ✔   |       ✔         |✔   |
 |Биз|     [[SubscriptionService\|Сервис. Бизнес. SubscriptionService]]     |      Вика    |    2    |    ✔   |       ✔         |
