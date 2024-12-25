@@ -13,6 +13,9 @@ https://meet.google.com/uno-vhiz-rfp
 Рекомендация:
 Предложили писать тесты (TDD)
 
+### Обсуждали
+* UserIdentityService
+
 # 18.12.2024
 ### Участвовали:
 * Ганиева Гузель
